@@ -1,0 +1,37 @@
+{
+  "原生 LLM（无检索）": {
+    "n": 32,
+    "accuracy": 34.375,
+    "accuracy_std": 0.0,
+    "hallucination": 65.625,
+    "hallucination_std": 0.0,
+    "recall": null
+  },
+  "标准 RAG（理想机翻）": {
+    "n": 32,
+    "accuracy": 100.0,
+    "accuracy_std": 0.0,
+    "hallucination": 0.0,
+    "hallucination_std": 0.0,
+    "recall": 100.0,
+    "recall_std": 0.0
+  },
+  "标准 RAG（现实机翻）": {
+    "n": 32,
+    "accuracy": 78.125,
+    "accuracy_std": 0.0,
+    "hallucination": 18.75,
+    "hallucination_std": 0.0,
+    "recall": 78.125,
+    "recall_std": 0.0
+  },
+  "本文框架（对比+校验）": {
+    "n": 32,
+    "accuracy": 100.0,
+    "accuracy_std": 0.0,
+    "hallucination": 0.0,
+    "hallucination_std": 0.0,
+    "recall": 100.0,
+    "recall_std": 0.0
+  }
+}

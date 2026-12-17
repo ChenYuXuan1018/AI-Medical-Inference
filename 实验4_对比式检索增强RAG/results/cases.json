@@ -1,0 +1,2178 @@
+[
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q000",
+    "topic": "雅鲁藏布江",
+    "attr": "发源地区",
+    "pred": "横断山区",
+    "gold": "喜马拉雅北麓",
+    "correct": false,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q001",
+    "topic": "雅鲁藏布江",
+    "attr": "流经地区",
+    "pred": "藏南谷地",
+    "gold": "藏南谷地",
+    "correct": true,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q002",
+    "topic": "雅鲁藏布江",
+    "attr": "主要支流",
+    "pred": "百万行",
+    "gold": "拉萨河",
+    "correct": false,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q003",
+    "topic": "雅鲁藏布江",
+    "attr": "出境名称",
+    "pred": "布拉马普特拉河",
+    "gold": "布拉马普特拉河",
+    "correct": true,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q004",
+    "topic": "酥油茶",
+    "attr": "主要原料",
+    "pred": "慢性缺氧",
+    "gold": "砖茶与酥油",
+    "correct": false,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q005",
+    "topic": "酥油茶",
+    "attr": "制作方式",
+    "pred": "四千五百米",
+    "gold": "反复搅打",
+    "correct": false,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q006",
+    "topic": "酥油茶",
+    "attr": "主要功效",
+    "pred": "尽快下撤",
+    "gold": "御寒提神",
+    "correct": false,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q007",
+    "topic": "酥油茶",
+    "attr": "常见场合",
+    "pred": "待客",
+    "gold": "待客",
+    "correct": true,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q008",
+    "topic": "格萨尔王传",
+    "attr": "体裁类别",
+    "pred": "英雄史诗",
+    "gold": "英雄史诗",
+    "correct": true,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q009",
+    "topic": "格萨尔王传",
+    "attr": "流传地区",
+    "pred": "经书书写",
+    "gold": "青藏高原",
+    "correct": false,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q010",
+    "topic": "格萨尔王传",
+    "attr": "传承方式",
+    "pred": "藏红花素",
+    "gold": "民间说唱",
+    "correct": false,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q011",
+    "topic": "格萨尔王传",
+    "attr": "篇幅规模",
+    "pred": "干咳胸闷",
+    "gold": "百万行",
+    "correct": false,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q012",
+    "topic": "藏历新年",
+    "attr": "历法体系",
+    "pred": "藏历",
+    "gold": "藏历",
+    "correct": true,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q013",
+    "topic": "藏历新年",
+    "attr": "主要习俗",
+    "pred": "吃切玛",
+    "gold": "吃切玛",
+    "correct": true,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q014",
+    "topic": "藏历新年",
+    "attr": "节庆时长",
+    "pred": "快速登高",
+    "gold": "十五天",
+    "correct": false,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q015",
+    "topic": "藏历新年",
+    "attr": "常见活动",
+    "pred": "公元七世纪",
+    "gold": "赛马",
+    "correct": false,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q016",
+    "topic": "羌塘草原",
+    "attr": "所在地区",
+    "pred": "藏北",
+    "gold": "藏北",
+    "correct": true,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q017",
+    "topic": "羌塘草原",
+    "attr": "平均海拔",
+    "pred": "四千五百米",
+    "gold": "四千五百米",
+    "correct": true,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q018",
+    "topic": "羌塘草原",
+    "attr": "主要动物",
+    "pred": "四千七百米",
+    "gold": "藏羚羊",
+    "correct": false,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q019",
+    "topic": "羌塘草原",
+    "attr": "气候类型",
+    "pred": "畏光流泪",
+    "gold": "高寒气候",
+    "correct": false,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q020",
+    "topic": "藏羚羊",
+    "attr": "主要栖息地",
+    "pred": "立即吸氧",
+    "gold": "可可西里",
+    "correct": false,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q021",
+    "topic": "藏羚羊",
+    "attr": "迁徙季节",
+    "pred": "夏季",
+    "gold": "夏季",
+    "correct": true,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q022",
+    "topic": "藏羚羊",
+    "attr": "保护级别",
+    "pred": "英雄史诗",
+    "gold": "国家一级",
+    "correct": false,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q023",
+    "topic": "藏羚羊",
+    "attr": "主要威胁",
+    "pred": "八千八百米",
+    "gold": "栖息地破碎",
+    "correct": false,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q024",
+    "topic": "高山栎",
+    "attr": "分布海拔",
+    "pred": "春季",
+    "gold": "三千米上下",
+    "correct": false,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q025",
+    "topic": "高山栎",
+    "attr": "主要用途",
+    "pred": "阴凉干燥",
+    "gold": "薪柴",
+    "correct": false,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q026",
+    "topic": "高山栎",
+    "attr": "生长特点",
+    "pred": "藏羚羊",
+    "gold": "生长缓慢",
+    "correct": false,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q027",
+    "topic": "高山栎",
+    "attr": "生态作用",
+    "pred": "快速登高",
+    "gold": "水土保持",
+    "correct": false,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q028",
+    "topic": "藏纸",
+    "attr": "主要原料",
+    "pred": "狼毒草",
+    "gold": "狼毒草",
+    "correct": true,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q029",
+    "topic": "藏纸",
+    "attr": "主要特点",
+    "pred": "防虫耐折",
+    "gold": "防虫耐折",
+    "correct": true,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q030",
+    "topic": "藏纸",
+    "attr": "产地地区",
+    "pred": "喜马拉雅",
+    "gold": "尼木",
+    "correct": false,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "原生 LLM（无检索）",
+    "q_id": "q031",
+    "topic": "藏纸",
+    "attr": "传统用途",
+    "pred": "四千四百米",
+    "gold": "经书书写",
+    "correct": false,
+    "consistency_supported": false,
+    "consistency_score": 0.0,
+    "reason": "无检索参考，无法佐证",
+    "repaired": false,
+    "retrieved": [],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q000",
+    "topic": "雅鲁藏布江",
+    "attr": "发源地区",
+    "pred": "喜马拉雅北麓",
+    "gold": "喜马拉雅北麓",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9703,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d064"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q001",
+    "topic": "雅鲁藏布江",
+    "attr": "流经地区",
+    "pred": "藏南谷地",
+    "gold": "藏南谷地",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9739,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d065"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q002",
+    "topic": "雅鲁藏布江",
+    "attr": "主要支流",
+    "pred": "拉萨河",
+    "gold": "拉萨河",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9379,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d066"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q003",
+    "topic": "雅鲁藏布江",
+    "attr": "出境名称",
+    "pred": "布拉马普特拉河",
+    "gold": "布拉马普特拉河",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9779,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d067"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q004",
+    "topic": "酥油茶",
+    "attr": "主要原料",
+    "pred": "砖茶与酥油",
+    "gold": "砖茶与酥油",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9823,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d068"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q005",
+    "topic": "酥油茶",
+    "attr": "制作方式",
+    "pred": "反复搅打",
+    "gold": "反复搅打",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9708,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d069"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q006",
+    "topic": "酥油茶",
+    "attr": "主要功效",
+    "pred": "御寒提神",
+    "gold": "御寒提神",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9764,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d070"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q007",
+    "topic": "酥油茶",
+    "attr": "常见场合",
+    "pred": "待客",
+    "gold": "待客",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9506,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d071"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q008",
+    "topic": "格萨尔王传",
+    "attr": "体裁类别",
+    "pred": "英雄史诗",
+    "gold": "英雄史诗",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9675,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d072"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q009",
+    "topic": "格萨尔王传",
+    "attr": "流传地区",
+    "pred": "青藏高原",
+    "gold": "青藏高原",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9536,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d073"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q010",
+    "topic": "格萨尔王传",
+    "attr": "传承方式",
+    "pred": "民间说唱",
+    "gold": "民间说唱",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9708,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d074"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q011",
+    "topic": "格萨尔王传",
+    "attr": "篇幅规模",
+    "pred": "百万行",
+    "gold": "百万行",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9504,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d075"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q012",
+    "topic": "藏历新年",
+    "attr": "历法体系",
+    "pred": "藏历",
+    "gold": "藏历",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.959,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d076"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q013",
+    "topic": "藏历新年",
+    "attr": "主要习俗",
+    "pred": "吃切玛",
+    "gold": "吃切玛",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9656,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d077"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q014",
+    "topic": "藏历新年",
+    "attr": "节庆时长",
+    "pred": "十五天",
+    "gold": "十五天",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9414,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d078"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q015",
+    "topic": "藏历新年",
+    "attr": "常见活动",
+    "pred": "赛马",
+    "gold": "赛马",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9224,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d079"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q016",
+    "topic": "羌塘草原",
+    "attr": "所在地区",
+    "pred": "藏北",
+    "gold": "藏北",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9353,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d080"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q017",
+    "topic": "羌塘草原",
+    "attr": "平均海拔",
+    "pred": "四千五百米",
+    "gold": "四千五百米",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9597,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d081"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q018",
+    "topic": "羌塘草原",
+    "attr": "主要动物",
+    "pred": "藏羚羊",
+    "gold": "藏羚羊",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9695,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d082"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q019",
+    "topic": "羌塘草原",
+    "attr": "气候类型",
+    "pred": "高寒气候",
+    "gold": "高寒气候",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9767,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d083"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q020",
+    "topic": "藏羚羊",
+    "attr": "主要栖息地",
+    "pred": "可可西里",
+    "gold": "可可西里",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.974,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d084"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q021",
+    "topic": "藏羚羊",
+    "attr": "迁徙季节",
+    "pred": "夏季",
+    "gold": "夏季",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9647,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d085"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q022",
+    "topic": "藏羚羊",
+    "attr": "保护级别",
+    "pred": "国家一级",
+    "gold": "国家一级",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9726,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d086"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q023",
+    "topic": "藏羚羊",
+    "attr": "主要威胁",
+    "pred": "栖息地破碎",
+    "gold": "栖息地破碎",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9697,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d087"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q024",
+    "topic": "高山栎",
+    "attr": "分布海拔",
+    "pred": "三千米上下",
+    "gold": "三千米上下",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9753,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d088"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q025",
+    "topic": "高山栎",
+    "attr": "主要用途",
+    "pred": "薪柴",
+    "gold": "薪柴",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9388,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d089"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q026",
+    "topic": "高山栎",
+    "attr": "生长特点",
+    "pred": "生长缓慢",
+    "gold": "生长缓慢",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9732,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d090"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q027",
+    "topic": "高山栎",
+    "attr": "生态作用",
+    "pred": "水土保持",
+    "gold": "水土保持",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9731,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d091"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q028",
+    "topic": "藏纸",
+    "attr": "主要原料",
+    "pred": "狼毒草",
+    "gold": "狼毒草",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.946,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d092"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q029",
+    "topic": "藏纸",
+    "attr": "主要特点",
+    "pred": "防虫耐折",
+    "gold": "防虫耐折",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9664,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d093"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q030",
+    "topic": "藏纸",
+    "attr": "产地地区",
+    "pred": "尼木",
+    "gold": "尼木",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9485,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d094"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（理想机翻）",
+    "q_id": "q031",
+    "topic": "藏纸",
+    "attr": "传统用途",
+    "pred": "经书书写",
+    "gold": "经书书写",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9756,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d095"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q000",
+    "topic": "雅鲁藏布江",
+    "attr": "发源地区",
+    "pred": "牧区",
+    "gold": "喜马拉雅北麓",
+    "correct": false,
+    "consistency_supported": true,
+    "consistency_score": 0.954,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d009"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q001",
+    "topic": "雅鲁藏布江",
+    "attr": "流经地区",
+    "pred": "拉萨河",
+    "gold": "藏南谷地",
+    "correct": false,
+    "consistency_supported": true,
+    "consistency_score": 0.9379,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d066"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q002",
+    "topic": "雅鲁藏布江",
+    "attr": "主要支流",
+    "pred": "拉萨河",
+    "gold": "拉萨河",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9379,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d066"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q003",
+    "topic": "雅鲁藏布江",
+    "attr": "出境名称",
+    "pred": "布拉马普特拉河",
+    "gold": "布拉马普特拉河",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9779,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d067"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q004",
+    "topic": "酥油茶",
+    "attr": "主要原料",
+    "pred": "狼毒草",
+    "gold": "砖茶与酥油",
+    "correct": false,
+    "consistency_supported": true,
+    "consistency_score": 0.946,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d092"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q005",
+    "topic": "酥油茶",
+    "attr": "制作方式",
+    "pred": "反复搅打",
+    "gold": "反复搅打",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9708,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d069"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q006",
+    "topic": "酥油茶",
+    "attr": "主要功效",
+    "pred": "砖茶与酥油",
+    "gold": "御寒提神",
+    "correct": false,
+    "consistency_supported": true,
+    "consistency_score": 0.9823,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d068"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q007",
+    "topic": "酥油茶",
+    "attr": "常见场合",
+    "pred": "砖茶与酥油",
+    "gold": "待客",
+    "correct": false,
+    "consistency_supported": true,
+    "consistency_score": 0.9823,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d068"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q008",
+    "topic": "格萨尔王传",
+    "attr": "体裁类别",
+    "pred": "英雄史诗",
+    "gold": "英雄史诗",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9675,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d072"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q009",
+    "topic": "格萨尔王传",
+    "attr": "流传地区",
+    "pred": "青藏高原",
+    "gold": "青藏高原",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9536,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d073"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q010",
+    "topic": "格萨尔王传",
+    "attr": "传承方式",
+    "pred": "民间说唱",
+    "gold": "民间说唱",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9708,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d074"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q011",
+    "topic": "格萨尔王传",
+    "attr": "篇幅规模",
+    "pred": "百万行",
+    "gold": "百万行",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9504,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d075"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q012",
+    "topic": "藏历新年",
+    "attr": "历法体系",
+    "pred": "藏历",
+    "gold": "藏历",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.959,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d076"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q013",
+    "topic": "藏历新年",
+    "attr": "主要习俗",
+    "pred": "吃切玛",
+    "gold": "吃切玛",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9656,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d077"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q014",
+    "topic": "藏历新年",
+    "attr": "节庆时长",
+    "pred": "十五天",
+    "gold": "十五天",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9414,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d078"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q015",
+    "topic": "藏历新年",
+    "attr": "常见活动",
+    "pred": "藏历",
+    "gold": "赛马",
+    "correct": false,
+    "consistency_supported": true,
+    "consistency_score": 0.959,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d076"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q016",
+    "topic": "羌塘草原",
+    "attr": "所在地区",
+    "pred": "藏北",
+    "gold": "藏北",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9353,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d080"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q017",
+    "topic": "羌塘草原",
+    "attr": "平均海拔",
+    "pred": "四千五百米",
+    "gold": "四千五百米",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9597,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d081"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q018",
+    "topic": "羌塘草原",
+    "attr": "主要动物",
+    "pred": "藏北",
+    "gold": "藏羚羊",
+    "correct": false,
+    "consistency_supported": true,
+    "consistency_score": 0.9353,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d080"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q019",
+    "topic": "羌塘草原",
+    "attr": "气候类型",
+    "pred": "高寒气候",
+    "gold": "高寒气候",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9767,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d083"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q020",
+    "topic": "藏羚羊",
+    "attr": "主要栖息地",
+    "pred": "可可西里",
+    "gold": "可可西里",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.974,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d084"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q021",
+    "topic": "藏羚羊",
+    "attr": "迁徙季节",
+    "pred": "夏季",
+    "gold": "夏季",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9647,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d085"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q022",
+    "topic": "藏羚羊",
+    "attr": "保护级别",
+    "pred": "国家一级",
+    "gold": "国家一级",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9726,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d086"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q023",
+    "topic": "藏羚羊",
+    "attr": "主要威胁",
+    "pred": "栖息地破碎",
+    "gold": "栖息地破碎",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9697,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d087"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q024",
+    "topic": "高山栎",
+    "attr": "分布海拔",
+    "pred": "三千米上下",
+    "gold": "三千米上下",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9753,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d088"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q025",
+    "topic": "高山栎",
+    "attr": "主要用途",
+    "pred": "薪柴",
+    "gold": "薪柴",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9388,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d089"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q026",
+    "topic": "高山栎",
+    "attr": "生长特点",
+    "pred": "生长缓慢",
+    "gold": "生长缓慢",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9732,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d090"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q027",
+    "topic": "高山栎",
+    "attr": "生态作用",
+    "pred": "水土保持",
+    "gold": "水土保持",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9731,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d091"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q028",
+    "topic": "藏纸",
+    "attr": "主要原料",
+    "pred": "狼毒草",
+    "gold": "狼毒草",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.946,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d092"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q029",
+    "topic": "藏纸",
+    "attr": "主要特点",
+    "pred": "防虫耐折",
+    "gold": "防虫耐折",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9664,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d093"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q030",
+    "topic": "藏纸",
+    "attr": "产地地区",
+    "pred": "尼木",
+    "gold": "尼木",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9485,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d094"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "标准 RAG（现实机翻）",
+    "q_id": "q031",
+    "topic": "藏纸",
+    "attr": "传统用途",
+    "pred": "经书书写",
+    "gold": "经书书写",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9756,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d095"
+    ],
+    "margin": 1.0
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q000",
+    "topic": "雅鲁藏布江",
+    "attr": "发源地区",
+    "pred": "喜马拉雅北麓",
+    "gold": "喜马拉雅北麓",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9703,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d064",
+      "d065",
+      "d066"
+    ],
+    "margin": 0.2034
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q001",
+    "topic": "雅鲁藏布江",
+    "attr": "流经地区",
+    "pred": "藏南谷地",
+    "gold": "藏南谷地",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9739,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d065",
+      "d066",
+      "d064"
+    ],
+    "margin": 0.2581
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q002",
+    "topic": "雅鲁藏布江",
+    "attr": "主要支流",
+    "pred": "拉萨河",
+    "gold": "拉萨河",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9379,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d066",
+      "d065",
+      "d064"
+    ],
+    "margin": 0.2291
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q003",
+    "topic": "雅鲁藏布江",
+    "attr": "出境名称",
+    "pred": "布拉马普特拉河",
+    "gold": "布拉马普特拉河",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9779,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d067",
+      "d065",
+      "d066"
+    ],
+    "margin": 0.2148
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q004",
+    "topic": "酥油茶",
+    "attr": "主要原料",
+    "pred": "砖茶与酥油",
+    "gold": "砖茶与酥油",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9823,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d068",
+      "d060",
+      "d092"
+    ],
+    "margin": 0.1348
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q005",
+    "topic": "酥油茶",
+    "attr": "制作方式",
+    "pred": "反复搅打",
+    "gold": "反复搅打",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9708,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d069",
+      "d068",
+      "d071"
+    ],
+    "margin": 0.2279
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q006",
+    "topic": "酥油茶",
+    "attr": "主要功效",
+    "pred": "御寒提神",
+    "gold": "御寒提神",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9764,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d070",
+      "d068",
+      "d037"
+    ],
+    "margin": 0.2723
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q007",
+    "topic": "酥油茶",
+    "attr": "常见场合",
+    "pred": "待客",
+    "gold": "待客",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9506,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d071",
+      "d068",
+      "d008"
+    ],
+    "margin": 0.2807
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q008",
+    "topic": "格萨尔王传",
+    "attr": "体裁类别",
+    "pred": "英雄史诗",
+    "gold": "英雄史诗",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9675,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d072",
+      "d022",
+      "d028"
+    ],
+    "margin": 0.2964
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q009",
+    "topic": "格萨尔王传",
+    "attr": "流传地区",
+    "pred": "青藏高原",
+    "gold": "青藏高原",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9536,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d073",
+      "d072",
+      "d074"
+    ],
+    "margin": 0.3127
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q010",
+    "topic": "格萨尔王传",
+    "attr": "传承方式",
+    "pred": "民间说唱",
+    "gold": "民间说唱",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9708,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d074",
+      "d073",
+      "d075"
+    ],
+    "margin": 0.3264
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q011",
+    "topic": "格萨尔王传",
+    "attr": "篇幅规模",
+    "pred": "百万行",
+    "gold": "百万行",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9504,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d075",
+      "d074",
+      "d072"
+    ],
+    "margin": 0.3619
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q012",
+    "topic": "藏历新年",
+    "attr": "历法体系",
+    "pred": "藏历",
+    "gold": "藏历",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.959,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d076",
+      "d077",
+      "d079"
+    ],
+    "margin": 0.3259
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q013",
+    "topic": "藏历新年",
+    "attr": "主要习俗",
+    "pred": "吃切玛",
+    "gold": "吃切玛",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9656,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d077",
+      "d076",
+      "d079"
+    ],
+    "margin": 0.3218
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q014",
+    "topic": "藏历新年",
+    "attr": "节庆时长",
+    "pred": "十五天",
+    "gold": "十五天",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9414,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d078",
+      "d076",
+      "d063"
+    ],
+    "margin": 0.4457
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q015",
+    "topic": "藏历新年",
+    "attr": "常见活动",
+    "pred": "赛马",
+    "gold": "赛马",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9235,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d079",
+      "d076",
+      "d077"
+    ],
+    "margin": 0.306
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q016",
+    "topic": "羌塘草原",
+    "attr": "所在地区",
+    "pred": "藏北",
+    "gold": "藏北",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9376,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d080",
+      "d046",
+      "d081"
+    ],
+    "margin": 0.2183
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q017",
+    "topic": "羌塘草原",
+    "attr": "平均海拔",
+    "pred": "四千五百米",
+    "gold": "四千五百米",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9597,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d081",
+      "d080",
+      "d083"
+    ],
+    "margin": 0.4066
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q018",
+    "topic": "羌塘草原",
+    "attr": "主要动物",
+    "pred": "藏羚羊",
+    "gold": "藏羚羊",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9695,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d082",
+      "d080",
+      "d081"
+    ],
+    "margin": 0.4757
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q019",
+    "topic": "羌塘草原",
+    "attr": "气候类型",
+    "pred": "高寒气候",
+    "gold": "高寒气候",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9767,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d083",
+      "d082",
+      "d045"
+    ],
+    "margin": 0.4068
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q020",
+    "topic": "藏羚羊",
+    "attr": "主要栖息地",
+    "pred": "可可西里",
+    "gold": "可可西里",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.974,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d084",
+      "d085",
+      "d087"
+    ],
+    "margin": 0.4106
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q021",
+    "topic": "藏羚羊",
+    "attr": "迁徙季节",
+    "pred": "夏季",
+    "gold": "夏季",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9647,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d085",
+      "d086",
+      "d018"
+    ],
+    "margin": 0.3702
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q022",
+    "topic": "藏羚羊",
+    "attr": "保护级别",
+    "pred": "国家一级",
+    "gold": "国家一级",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9726,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d086",
+      "d085",
+      "d087"
+    ],
+    "margin": 0.3124
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q023",
+    "topic": "藏羚羊",
+    "attr": "主要威胁",
+    "pred": "栖息地破碎",
+    "gold": "栖息地破碎",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9697,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d087",
+      "d085",
+      "d086"
+    ],
+    "margin": 0.2242
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q024",
+    "topic": "高山栎",
+    "attr": "分布海拔",
+    "pred": "三千米上下",
+    "gold": "三千米上下",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9753,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d088",
+      "d091",
+      "d051"
+    ],
+    "margin": 0.3213
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q025",
+    "topic": "高山栎",
+    "attr": "主要用途",
+    "pred": "薪柴",
+    "gold": "薪柴",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9388,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d089",
+      "d035",
+      "d090"
+    ],
+    "margin": 0.2818
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q026",
+    "topic": "高山栎",
+    "attr": "生长特点",
+    "pred": "生长缓慢",
+    "gold": "生长缓慢",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9732,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d090",
+      "d089",
+      "d091"
+    ],
+    "margin": 0.3286
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q027",
+    "topic": "高山栎",
+    "attr": "生态作用",
+    "pred": "水土保持",
+    "gold": "水土保持",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9731,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d091",
+      "d090",
+      "d089"
+    ],
+    "margin": 0.3418
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q028",
+    "topic": "藏纸",
+    "attr": "主要原料",
+    "pred": "狼毒草",
+    "gold": "狼毒草",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.946,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d092",
+      "d060",
+      "d006"
+    ],
+    "margin": 0.1861
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q029",
+    "topic": "藏纸",
+    "attr": "主要特点",
+    "pred": "防虫耐折",
+    "gold": "防虫耐折",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9664,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d093",
+      "d054",
+      "d094"
+    ],
+    "margin": 0.2289
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q030",
+    "topic": "藏纸",
+    "attr": "产地地区",
+    "pred": "尼木",
+    "gold": "尼木",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9485,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d094",
+      "d005",
+      "d093"
+    ],
+    "margin": 0.3728
+  },
+  {
+    "system": "本文框架（对比+校验）",
+    "q_id": "q031",
+    "topic": "藏纸",
+    "attr": "传统用途",
+    "pred": "经书书写",
+    "gold": "经书书写",
+    "correct": true,
+    "consistency_supported": true,
+    "consistency_score": 0.9756,
+    "reason": "答案可取到参考中的直接支持",
+    "repaired": false,
+    "retrieved": [
+      "d095",
+      "d007",
+      "d004"
+    ],
+    "margin": 0.3332
+  }
+]

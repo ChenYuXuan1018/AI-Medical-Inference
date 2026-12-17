@@ -1,0 +1,37 @@
+[
+  {
+    "name": "完整方案",
+    "accuracy": 100.0,
+    "hallucination": 0.0,
+    "recall": 100.0,
+    "note": "字段打分 + 对比重排 + 硬负例 + 校验"
+  },
+  {
+    "name": "去字段打分",
+    "accuracy": 96.875,
+    "hallucination": 3.125,
+    "recall": 100.0,
+    "note": "只比整句相似度"
+  },
+  {
+    "name": "去对比重排",
+    "accuracy": 0.0,
+    "hallucination": 100.0,
+    "recall": 3.125,
+    "note": "只做字面检索，不进共享语义空间"
+  },
+  {
+    "name": "去硬负例",
+    "accuracy": 100.0,
+    "hallucination": 0.0,
+    "recall": 100.0,
+    "note": "训练目标去掉硬负例"
+  },
+  {
+    "name": "词典不覆盖测试主题",
+    "accuracy": 6.25,
+    "hallucination": 93.75,
+    "recall": 12.5,
+    "note": "词表只有训练主题，检验泄漏敏感性"
+  }
+]

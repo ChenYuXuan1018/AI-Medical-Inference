@@ -1,0 +1,31 @@
+﻿[设备] cuda | torch 2.6.0+cu124 | cuda=True
+[数据] 数据源=synthetic 设定=5-way 1-shot query=15
+
+===== 训练方法: baseline | 参数量 11.431 M =====
+  [baseline] episode 1/100  train_acc=61.33%  loss=1.3825
+  [baseline] 验证集准确率: 95.87%
+  [baseline] 验证集准确率: 99.00%
+  [baseline] episode 50/100  train_acc=100.00%  loss=0.0005
+  [baseline] 验证集准确率: 99.40%
+  [baseline] 验证集准确率: 99.67%
+  [baseline] episode 100/100  train_acc=100.00%  loss=0.0037
+  [baseline] 验证集准确率: 99.27%
+===== baseline 最佳验证准确率: 99.67% =====
+[对比] 原型基线(ProtoNet): 99.17 ± 0.79%
+
+===== 训练方法: maml | 参数量 11.434 M =====
+  [maml] episode 1/100  train_acc=22.67%  loss=1.6128
+  [maml] 验证集准确率: 24.00%
+  [maml] 验证集准确率: 22.00%
+  [maml] episode 50/100  train_acc=52.00%  loss=1.5300
+  [maml] 验证集准确率: 21.47%
+  [maml] 验证集准确率: 16.27%
+  [maml] episode 100/100  train_acc=60.00%  loss=1.1920
+  [maml] 验证集准确率: 17.47%
+===== maml 最佳验证准确率: 24.00% =====
+[对比] 元学习 MAML: 20.00 ± 2.82%
+
+===== 训练方法: calib_proto | 参数量 11.433 M =====
+  [calib_proto] episode 1/100  train_acc=50.67%  loss=1.2923
+  [calib_proto] 验证集准确率: 99.00%
+  [calib_proto] 验证集准确率: 100.00%
